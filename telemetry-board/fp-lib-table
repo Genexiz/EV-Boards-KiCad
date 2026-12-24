@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "LMR14006YDDCR")(type "KiCad")(uri "${KIPRJMOD}/LMR14006YDDCR.pretty")(options "")(descr "LMR14006 DDC (SOT-23-THIN) reconstructed footprint"))
+)
